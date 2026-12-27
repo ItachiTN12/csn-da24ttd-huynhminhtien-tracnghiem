@@ -47,6 +47,7 @@ Nếu muốn chạy qua máy chủ cục bộ, mở terminal trong thư mục `S
 
 ```
 csn-da24ttd-huynhminhtien-tracnghiem/
+├── .github/workflows/   đăng thư mục Src lên GitHub Pages
 ├── Src/       mã nguồn website (index.html, style.css, app.js, questions.js)
 ├── Progress-report/  báo cáo tiến độ
 ├── Slide/     slide báo cáo
