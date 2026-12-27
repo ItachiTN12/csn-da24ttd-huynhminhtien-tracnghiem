@@ -8,7 +8,7 @@
 | MSSV | 110124186 |
 | Lớp | DA24TTD |
 | Giảng viên hướng dẫn | TS. Đoàn Phước Miền |
-| Đơn vị | Khoa Công nghệ Thông tin, Trường Kỹ thuật và Công nghệ, Trường Đại học Trà Vinh |
+| Đơn vị | Khoa Công nghệ Thông tin, Trường Kỹ thuật và Công nghệ, Đại học Trà Vinh |
 | Thời gian thực hiện | 12/10/2026 – 20/12/2026 |
 
 ## Giới thiệu
@@ -48,6 +48,7 @@ Nếu muốn chạy qua máy chủ cục bộ, mở terminal trong thư mục `S
 ```
 csn-da24ttd-huynhminhtien-tracnghiem/
 ├── Src/       mã nguồn website (index.html, style.css, app.js, questions.js)
+├── Progress-report/  báo cáo tiến độ
 ├── Slide/     slide báo cáo
 ├── Poster/    poster
 ├── Thesis/    báo cáo (Word và PDF)
